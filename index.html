@@ -1,0 +1,430 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#032719">
+  <meta name="description" content="Experience luxury shortlet apartments with Teemotley Shortlet in Abuja.">
+  <title>Teemotley Shortlet | Luxury Living</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header" id="header">
+  <a href="#" class="logo">
+    <span class="logo-icon">⌂</span>
+    <span>TEEMOTLEY<small>SHORTLET</small></span>
+  </a>
+
+  <button class="menu-toggle" id="menuToggle">☰</button>
+
+  <nav class="navigation" id="navigation">
+    <a href="#home">Home</a>
+    <a href="#apartments">Apartments</a>
+    <a href="#about">About</a>
+    <a href="#features">Features</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+    <a href="#booking" class="nav-book">Book Now ↗</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content reveal">
+    <span class="eyebrow">WELCOME TO TEEMOTLEY SHORTLET</span>
+
+    <h1>Experience Luxury<br>
+      <span>in Every Stay.</span>
+    </h1>
+
+    <p>
+      Modern, fully furnished apartments in the heart of Abuja.
+      Comfort, style and convenience — all in one place.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#booking" class="gold-button">Book Your Stay →</a>
+      <a href="#apartments" class="outline-button">Explore Apartments</a>
+    </div>
+
+    <div class="hero-trust">
+      <span>✦ Premium Comfort</span>
+      <span>✦ Beautiful Spaces</span>
+      <span>✦ Exceptional Service</span>
+    </div>
+  </div>
+
+  <div class="hero-label">
+    <span>✦</span>
+    Premium Shortlet<br>Experience in Abuja
+  </div>
+</section>
+
+<!-- BOOKING SEARCH -->
+
+<section class="search-section" id="booking">
+  <form class="search-panel" id="searchForm">
+
+    <div class="search-field">
+      <label>CHECK IN</label>
+      <input type="date" id="checkIn" required>
+    </div>
+
+    <div class="search-field">
+      <label>CHECK OUT</label>
+      <input type="date" id="checkOut" required>
+    </div>
+
+    <div class="search-field">
+      <label>APARTMENT TYPE</label>
+      <select id="searchType">
+        <option value="">All Apartments</option>
+        <option>Studio Apartment</option>
+        <option>1 Bedroom Apartment</option>
+        <option>2 Bedroom Apartment</option>
+        <option>3 Bedroom Apartment</option>
+        <option>Duplex</option>
+      </select>
+    </div>
+
+    <button type="submit" class="search-button">⌕ Search</button>
+  </form>
+</section>
+
+<!-- APARTMENTS -->
+
+<section class="apartments-section section-padding" id="apartments">
+
+  <div class="section-heading reveal">
+    <span>OUR COLLECTION</span>
+    <h2>Discover Your Perfect Stay</h2>
+    <p>Beautiful spaces. Exceptional comfort. Unforgettable experiences.</p>
+  </div>
+
+  <div class="apartment-grid" id="apartmentGrid">
+
+    <article class="apartment-card reveal"
+      data-id="1"
+      data-type="Studio Apartment"
+      data-price="45000"
+      data-location="Abuja, Nigeria"
+      data-beds="1 Bed"
+      data-description="A beautifully furnished studio apartment designed for comfort, relaxation and memorable short stays."
+      data-image="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0">
+
+      <div class="apartment-image">
+        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0" alt="Luxury studio apartment">
+        <span class="image-tag">POPULAR</span>
+      </div>
+
+      <div class="apartment-info">
+        <div class="apartment-top">
+          <h3>Studio Apartment</h3>
+          <span>✦ 5.0</span>
+        </div>
+        <p>📍 Abuja, Nigeria</p>
+        <div class="apartment-bottom">
+          <strong>₦45,000 <small>/ night</small></strong>
+          <button class="details-button">View Details ↗</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="apartment-card reveal"
+      data-id="2"
+      data-type="1 Bedroom Apartment"
+      data-price="65000"
+      data-location="Abuja, Nigeria"
+      data-beds="1 Bedroom"
+      data-description="Enjoy a private and stylish one-bedroom apartment with an elegant living room and premium furnishings."
+      data-image="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace">
+
+      <div class="apartment-image">
+        <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace" alt="One bedroom luxury apartment">
+      </div>
+
+      <div class="apartment-info">
+        <div class="apartment-top">
+          <h3>1 Bedroom Apartment</h3>
+          <span>✦ 5.0</span>
+        </div>
+        <p>📍 Abuja, Nigeria</p>
+        <div class="apartment-bottom">
+          <strong>₦65,000 <small>/ night</small></strong>
+          <button class="details-button">View Details ↗</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="apartment-card reveal"
+      data-id="3"
+      data-type="2 Bedroom Apartment"
+      data-price="95000"
+      data-location="Abuja, Nigeria"
+      data-beds="2 Bedrooms"
+      data-description="A spacious two-bedroom apartment with a sophisticated interior, comfortable bedrooms and beautiful amenities."
+      data-image="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c">
+
+      <div class="apartment-image">
+        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c" alt="Two bedroom apartment">
+      </div>
+
+      <div class="apartment-info">
+        <div class="apartment-top">
+          <h3>2 Bedroom Apartment</h3>
+          <span>✦ 5.0</span>
+        </div>
+        <p>📍 Abuja, Nigeria</p>
+        <div class="apartment-bottom">
+          <strong>₦95,000 <small>/ night</small></strong>
+          <button class="details-button">View Details ↗</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="apartment-card reveal"
+      data-id="4"
+      data-type="3 Bedroom Apartment"
+      data-price="135000"
+      data-location="Abuja, Nigeria"
+      data-beds="3 Bedrooms"
+      data-description="A premium three-bedroom accommodation offering generous space, beautiful interiors and a relaxing atmosphere."
+      data-image="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d">
+
+      <div class="apartment-image">
+        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d" alt="Three bedroom apartment">
+      </div>
+
+      <div class="apartment-info">
+        <div class="apartment-top">
+          <h3>3 Bedroom Apartment</h3>
+          <span>✦ 5.0</span>
+        </div>
+        <p>📍 Abuja, Nigeria</p>
+        <div class="apartment-bottom">
+          <strong>₦135,000 <small>/ night</small></strong>
+          <button class="details-button">View Details ↗</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="apartment-card reveal"
+      data-id="5"
+      data-type="Duplex"
+      data-price="180000"
+      data-location="Abuja, Nigeria"
+      data-beds="4 Bedrooms"
+      data-description="Experience elevated luxury in this beautiful duplex with elegant spaces and premium furnishings."
+      data-image="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea">
+
+      <div class="apartment-image">
+        <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea" alt="Luxury duplex">
+      </div>
+
+      <div class="apartment-info">
+        <div class="apartment-top">
+          <h3>Luxury Duplex</h3>
+          <span>✦ 5.0</span>
+        </div>
+        <p>📍 Abuja, Nigeria</p>
+        <div class="apartment-bottom">
+          <strong>₦180,000 <small>/ night</small></strong>
+          <button class="details-button">View Details ↗</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="apartment-card reveal"
+      data-id="6"
+      data-type="Luxury Apartment"
+      data-price="110000"
+      data-location="Abuja, Nigeria"
+      data-beds="2 Bedrooms"
+      data-description="A carefully designed luxury apartment combining modern architecture, comfort and beautiful interiors."
+      data-image="https://images.unsplash.com/photo-1600607687644-c7171b42498f">
+
+      <div class="apartment-image">
+        <img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f" alt="Modern luxury apartment">
+      </div>
+
+      <div class="apartment-info">
+        <div class="apartment-top">
+          <h3>Luxury Apartment</h3>
+          <span>✦ 5.0</span>
+        </div>
+        <p>📍 Abuja, Nigeria</p>
+        <div class="apartment-bottom">
+          <strong>₦110,000 <small>/ night</small></strong>
+          <button class="details-button">View Details ↗</button>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+
+<section class="features-section" id="features">
+  <div class="features-inner reveal">
+    <div class="features-intro">
+      <span>THE TEEMOTLEY EXPERIENCE</span>
+      <h2>More Than Just<br><em>A Place to Stay.</em></h2>
+      <p>We bring together luxury, comfort and convenience to make every stay special.</p>
+    </div>
+
+    <div class="feature-item">
+      <span>♕</span>
+      <h3>Luxury Living</h3>
+      <p>Beautifully furnished spaces.</p>
+    </div>
+
+    <div class="feature-item">
+      <span>✦</span>
+      <h3>Comfort & Style</h3>
+      <p>Designed around your comfort.</p>
+    </div>
+
+    <div class="feature-item">
+      <span>◈</span>
+      <h3>Secure Stays</h3>
+      <p>Peace of mind throughout.</p>
+    </div>
+
+    <div class="feature-item">
+      <span>☎</span>
+      <h3>Guest Support</h3>
+      <p>Here whenever you need us.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+
+<section class="about-section section-padding" id="about">
+  <div class="about-image reveal">
+    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c" alt="Elegant apartment interior">
+  </div>
+
+  <div class="about-content reveal">
+    <span class="section-label">ABOUT TEEMOTLEY</span>
+    <h2>Your Comfort.<br>Our Priority.</h2>
+    <p>
+      At Teemotley Shortlet, we believe every stay should feel special.
+      Our carefully selected apartments combine beautiful interiors,
+      modern convenience and exceptional comfort.
+    </p>
+    <a href="#contact" class="gold-button">Discover More →</a>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+
+<section class="reviews-section section-padding" id="reviews">
+  <div class="section-heading reveal">
+    <span>GUEST EXPERIENCES</span>
+    <h2>What Our Guests Say</h2>
+    <p>Making every stay worth remembering.</p>
+  </div>
+
+  <div class="review-grid">
+    <div class="review-card reveal">
+      <div class="stars">★★★★★</div>
+      <p>"Beautiful apartment, lovely atmosphere and a very comfortable stay. I would definitely book again."</p>
+      <strong>Happy Guest</strong>
+    </div>
+
+    <div class="review-card reveal">
+      <div class="stars">★★★★★</div>
+      <p>"Everything was clean and beautifully arranged. A wonderful experience from beginning to end."</p>
+      <strong>Satisfied Guest</strong>
+    </div>
+
+    <div class="review-card reveal">
+      <div class="stars">★★★★★</div>
+      <p>"The apartment was exactly what I needed. Comfortable, stylish and relaxing."</p>
+      <strong>Valued Guest</strong>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact-section" id="contact">
+  <div class="contact-content reveal">
+    <span>YOUR NEXT STAY STARTS HERE</span>
+    <h2>Ready for a Beautiful Stay?</h2>
+    <p>Find your perfect apartment and let us make your stay memorable.</p>
+    <a href="#booking" class="gold-button">Explore & Book Now →</a>
+  </div>
+</section>
+
+</main>
+
+<!-- APARTMENT DETAILS MODAL -->
+
+<div class="modal" id="apartmentModal">
+  <div class="modal-content">
+    <button class="modal-close" id="modalClose">×</button>
+    <div id="modalDetails"></div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div>
+      <a href="#" class="logo footer-logo">
+        <span class="logo-icon">⌂</span>
+        <span>TEEMOTLEY<small>SHORTLET</small></span>
+      </a>
+      <p>Book. Relax. Enjoy.</p>
+    </div>
+
+    <div>
+      <h3>Quick Links</h3>
+      <a href="#home">Home</a>
+      <a href="#apartments">Apartments</a>
+      <a href="#about">About Us</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <div>
+      <h3>Contact Us</h3>
+      <p>📍 Abuja, Nigeria</p>
+      <p>☎ Contact details coming soon</p>
+      <p>✉ Email details coming soon</p>
+    </div>
+
+    <div>
+      <h3>Book Your Stay</h3>
+      <a href="#booking" class="gold-button">Book Now →</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 Teemotley Shortlet. All rights reserved.
+    <span>Designed by JALBUILD</span>
+  </div>
+</footer>
+
+<a href="#contact" class="floating-contact" aria-label="Contact us">✆</a>
+
+<script src="script.js"></script>
+
+</body>
+</html>
